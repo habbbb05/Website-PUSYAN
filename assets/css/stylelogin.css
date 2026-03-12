@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(26, 42, 128, 0.75),
+            rgba(59, 56, 160, 0.75),
+            rgba(122, 133, 193, 0.75),
+            rgba(178, 176, 232, 0.75)
+        ),
+        url("../img/unnur.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    z-index: 0;
+}
+
+
+/* ORNAMEN SAMAR */
+body::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: rgba(255, 255, 255, 0.25);
+    filter: blur(140px);
+    top: -120px;
+    left: -120px;
+    z-index: 1;
+}
+
+/* LOGIN CARD – TRANSPARAN */
+.login-container {
+    width: 360px;
+    padding: 35px 30px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 8px 30px rgba(26, 42, 128, 0.25);
+    text-align: center;
+    z-index: 2;
+}
+
+/* TEKS */
+.login-container h2 {
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.login-container p {
+    font-size: 14px;
+    color: #f1f1f1;
+    margin-bottom: 25px;
+}
+
+/* INPUT */
+.login-container input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #7A85C1;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.login-container input:focus {
+    border-color: #3B38A0;
+    box-shadow: 0 0 6px rgba(59, 56, 160, 0.35);
+}
+
+/* BUTTON */
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(to right, #1A2A80, #3B38A0);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: linear-gradient(to right, #3B38A0, #1A2A80);
+    transform: translateY(-1px);
+}
+
+/* FOOTER */
+.footer-text {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #f1f1f1;
+}
+
+/* ERROR */
+.error {
+    background: rgba(248, 215, 218, 0.9);
+    color: #842029;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
